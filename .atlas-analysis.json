@@ -1,0 +1,107 @@
+{
+  "projectType": "general",
+  "projectName": "Color Me",
+  "projectDescription": "Browser extension that lets users customize browser colors with a color wheel interface, supporting day/night modes and saved color palettes across multiple browsers",
+  "theme": "mint",
+  "primaryColor": "#0665fc",
+  "lightColor": "#7cb4fc",
+  "darkColor": "#04a4ec",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "introduction",
+              "features"
+            ]
+          },
+          {
+            "group": "Getting Started",
+            "pages": [
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "setup",
+              "building",
+              "testing",
+              "profiling"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "components",
+              "messaging",
+              "storage"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Background Scripts",
+            "pages": [
+              "api/background"
+            ]
+          },
+          {
+            "group": "Content Scripts",
+            "pages": [
+              "api/content",
+              "api/message-listener"
+            ]
+          },
+          {
+            "group": "Popup Interface",
+            "pages": [
+              "api/popup",
+              "api/color-table"
+            ]
+          },
+          {
+            "group": "Utilities",
+            "pages": [
+              "api/storage",
+              "api/send-messages"
+            ]
+          },
+          {
+            "group": "Types",
+            "pages": [
+              "api/types"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Interactive color wheel for precise color selection",
+    "Day/night mode switching with automatic color adaptation",
+    "Save and manage custom color palettes",
+    "Multi-browser support (Chrome, Firefox, Opera, Edge)",
+    "Storage persistence across sessions",
+    "Real-time color preview and application"
+  ],
+  "publicApiSurface": [
+    "Background class with tab management and message handling",
+    "ReinventedColorWheel component for color selection",
+    "setTheme function for applying color themes",
+    "updateColor function for dynamic color updates",
+    "changeMode function for day/night switching",
+    "storage utility for persistent data management",
+    "sendMessage utility for component communication",
+    "MessageListener for handling extension messages",
+    "Popup component with color table display",
+    "ColorTable component for saved color management"
+  ]
+}
